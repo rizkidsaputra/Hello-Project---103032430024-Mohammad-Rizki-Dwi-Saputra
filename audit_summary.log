@@ -1,0 +1,272 @@
+=== Audit Log - 2025-06-08 16:00:01 ===
+--- Last Login ---
+Username         Port     From                                       Latest
+root                                                                **Never logged in**
+daemon                                                              **Never logged in**
+bin                                                                 **Never logged in**
+sys                                                                 **Never logged in**
+sync                                                                **Never logged in**
+games                                                               **Never logged in**
+man                                                                 **Never logged in**
+lp                                                                  **Never logged in**
+mail                                                                **Never logged in**
+news                                                                **Never logged in**
+uucp                                                                **Never logged in**
+proxy                                                               **Never logged in**
+www-data                                                            **Never logged in**
+backup                                                              **Never logged in**
+list                                                                **Never logged in**
+irc                                                                 **Never logged in**
+_apt                                                                **Never logged in**
+nobody                                                              **Never logged in**
+systemd-network                                                     **Never logged in**
+systemd-timesync                                                    **Never logged in**
+dhcpcd                                                              **Never logged in**
+messagebus                                                          **Never logged in**
+syslog                                                              **Never logged in**
+systemd-resolve                                                     **Never logged in**
+uuidd                                                               **Never logged in**
+usbmux                                                              **Never logged in**
+tss                                                                 **Never logged in**
+systemd-oom                                                         **Never logged in**
+kernoops                                                            **Never logged in**
+whoopsie                                                            **Never logged in**
+dnsmasq                                                             **Never logged in**
+avahi                                                               **Never logged in**
+tcpdump                                                             **Never logged in**
+sssd                                                                **Never logged in**
+speech-dispatcher                                                    **Never logged in**
+cups-pk-helper                                                      **Never logged in**
+fwupd-refresh                                                       **Never logged in**
+saned                                                               **Never logged in**
+geoclue                                                             **Never logged in**
+cups-browsed                                                        **Never logged in**
+hplip                                                               **Never logged in**
+gnome-remote-desktop                                                    **Never logged in**
+polkitd                                                             **Never logged in**
+rtkit                                                               **Never logged in**
+colord                                                              **Never logged in**
+gnome-initial-setup                                                    **Never logged in**
+gdm                                                                 **Never logged in**
+nm-openvpn                                                          **Never logged in**
+ubuntu           pts/0    192.168.18.208                            Mon Jun  9 02:44:07 +0700 2025
+sshd                                                                **Never logged in**
+witness                                                             **Never logged in**
+rafly            pts/2    192.168.18.208                            Sun Jun  8 15:42:06 +0700 2025
+izanaqi                                                             **Never logged in**
+rizki                                                               **Never logged in**
+bind                                                                **Never logged in**
+--- Failed Login Attempts ---
+May 11 11:47:54 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+May 11 11:48:06 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+Jun 02 11:39:15 ubuntu sshd[3123]: Failed password for root from 192.168.54.69 port 49509 ssh2
+Jun 02 14:34:19 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:31 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:44 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 03 15:42:06 ubuntu sshd[3377]: Failed password for ubuntu from 10.110.0.178 port 59541 ssh2
+=== End of Audit ===
+
+=== Audit Log - 2025-06-09 20:00:02 ===
+--- Last Login ---
+Username         Port     From                                       Latest
+root                                                                **Never logged in**
+daemon                                                              **Never logged in**
+bin                                                                 **Never logged in**
+sys                                                                 **Never logged in**
+sync                                                                **Never logged in**
+games                                                               **Never logged in**
+man                                                                 **Never logged in**
+lp                                                                  **Never logged in**
+mail                                                                **Never logged in**
+news                                                                **Never logged in**
+uucp                                                                **Never logged in**
+proxy                                                               **Never logged in**
+www-data                                                            **Never logged in**
+backup                                                              **Never logged in**
+list                                                                **Never logged in**
+irc                                                                 **Never logged in**
+_apt                                                                **Never logged in**
+nobody                                                              **Never logged in**
+systemd-network                                                     **Never logged in**
+systemd-timesync                                                    **Never logged in**
+dhcpcd                                                              **Never logged in**
+messagebus                                                          **Never logged in**
+syslog                                                              **Never logged in**
+systemd-resolve                                                     **Never logged in**
+uuidd                                                               **Never logged in**
+usbmux                                                              **Never logged in**
+tss                                                                 **Never logged in**
+systemd-oom                                                         **Never logged in**
+kernoops                                                            **Never logged in**
+whoopsie                                                            **Never logged in**
+dnsmasq                                                             **Never logged in**
+avahi                                                               **Never logged in**
+tcpdump                                                             **Never logged in**
+sssd                                                                **Never logged in**
+speech-dispatcher                                                    **Never logged in**
+cups-pk-helper                                                      **Never logged in**
+fwupd-refresh                                                       **Never logged in**
+saned                                                               **Never logged in**
+geoclue                                                             **Never logged in**
+cups-browsed                                                        **Never logged in**
+hplip                                                               **Never logged in**
+gnome-remote-desktop                                                    **Never logged in**
+polkitd                                                             **Never logged in**
+rtkit                                                               **Never logged in**
+colord                                                              **Never logged in**
+gnome-initial-setup                                                    **Never logged in**
+gdm                                                                 **Never logged in**
+nm-openvpn                                                          **Never logged in**
+ubuntu           pts/1    192.168.18.208                            Mon Jun  9 19:55:42 +0700 2025
+sshd                                                                **Never logged in**
+witness                                                             **Never logged in**
+rafly            pts/2    192.168.18.208                            Sun Jun  8 15:42:06 +0700 2025
+izanaqi                                                             **Never logged in**
+rizki                                                               **Never logged in**
+bind                                                                **Never logged in**
+--- Failed Login Attempts ---
+May 11 11:47:54 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+May 11 11:48:06 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+Jun 02 11:39:15 ubuntu sshd[3123]: Failed password for root from 192.168.54.69 port 49509 ssh2
+Jun 02 14:34:19 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:31 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:44 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 03 15:42:06 ubuntu sshd[3377]: Failed password for ubuntu from 10.110.0.178 port 59541 ssh2
+=== End of Audit ===
+
+=== Audit Log - 2025-06-11 15:23:08 ===
+--- Last Login ---
+Username         Port     From                                       Latest
+root                                                                **Never logged in**
+daemon                                                              **Never logged in**
+bin                                                                 **Never logged in**
+sys                                                                 **Never logged in**
+sync                                                                **Never logged in**
+games                                                               **Never logged in**
+man                                                                 **Never logged in**
+lp                                                                  **Never logged in**
+mail                                                                **Never logged in**
+news                                                                **Never logged in**
+uucp                                                                **Never logged in**
+proxy                                                               **Never logged in**
+www-data                                                            **Never logged in**
+backup                                                              **Never logged in**
+list                                                                **Never logged in**
+irc                                                                 **Never logged in**
+_apt                                                                **Never logged in**
+nobody                                                              **Never logged in**
+systemd-network                                                     **Never logged in**
+systemd-timesync                                                    **Never logged in**
+dhcpcd                                                              **Never logged in**
+messagebus                                                          **Never logged in**
+syslog                                                              **Never logged in**
+systemd-resolve                                                     **Never logged in**
+uuidd                                                               **Never logged in**
+usbmux                                                              **Never logged in**
+tss                                                                 **Never logged in**
+systemd-oom                                                         **Never logged in**
+kernoops                                                            **Never logged in**
+whoopsie                                                            **Never logged in**
+dnsmasq                                                             **Never logged in**
+avahi                                                               **Never logged in**
+tcpdump                                                             **Never logged in**
+sssd                                                                **Never logged in**
+speech-dispatcher                                                    **Never logged in**
+cups-pk-helper                                                      **Never logged in**
+fwupd-refresh                                                       **Never logged in**
+saned                                                               **Never logged in**
+geoclue                                                             **Never logged in**
+cups-browsed                                                        **Never logged in**
+hplip                                                               **Never logged in**
+gnome-remote-desktop                                                    **Never logged in**
+polkitd                                                             **Never logged in**
+rtkit                                                               **Never logged in**
+colord                                                              **Never logged in**
+gnome-initial-setup                                                    **Never logged in**
+gdm                                                                 **Never logged in**
+nm-openvpn                                                          **Never logged in**
+ubuntu           pts/1    192.168.18.208                            Mon Jun  9 19:55:42 +0700 2025
+sshd                                                                **Never logged in**
+witness                                                             **Never logged in**
+rafly            pts/2    192.168.18.208                            Sun Jun  8 15:42:06 +0700 2025
+izanaqi                                                             **Never logged in**
+rizki                                                               **Never logged in**
+bind                                                                **Never logged in**
+--- Failed Login Attempts ---
+May 11 11:47:54 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+May 11 11:48:06 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+Jun 02 11:39:15 ubuntu sshd[3123]: Failed password for root from 192.168.54.69 port 49509 ssh2
+Jun 02 14:34:19 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:31 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:44 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 03 15:42:06 ubuntu sshd[3377]: Failed password for ubuntu from 10.110.0.178 port 59541 ssh2
+=== End of Audit ===
+
+=== Audit Log - 2025-06-12 00:00:01 ===
+--- Last Login ---
+Username         Port     From                                       Latest
+root                                                                **Never logged in**
+daemon                                                              **Never logged in**
+bin                                                                 **Never logged in**
+sys                                                                 **Never logged in**
+sync                                                                **Never logged in**
+games                                                               **Never logged in**
+man                                                                 **Never logged in**
+lp                                                                  **Never logged in**
+mail                                                                **Never logged in**
+news                                                                **Never logged in**
+uucp                                                                **Never logged in**
+proxy                                                               **Never logged in**
+www-data                                                            **Never logged in**
+backup                                                              **Never logged in**
+list                                                                **Never logged in**
+irc                                                                 **Never logged in**
+_apt                                                                **Never logged in**
+nobody                                                              **Never logged in**
+systemd-network                                                     **Never logged in**
+systemd-timesync                                                    **Never logged in**
+dhcpcd                                                              **Never logged in**
+messagebus                                                          **Never logged in**
+syslog                                                              **Never logged in**
+systemd-resolve                                                     **Never logged in**
+uuidd                                                               **Never logged in**
+usbmux                                                              **Never logged in**
+tss                                                                 **Never logged in**
+systemd-oom                                                         **Never logged in**
+kernoops                                                            **Never logged in**
+whoopsie                                                            **Never logged in**
+dnsmasq                                                             **Never logged in**
+avahi                                                               **Never logged in**
+tcpdump                                                             **Never logged in**
+sssd                                                                **Never logged in**
+speech-dispatcher                                                    **Never logged in**
+cups-pk-helper                                                      **Never logged in**
+fwupd-refresh                                                       **Never logged in**
+saned                                                               **Never logged in**
+geoclue                                                             **Never logged in**
+cups-browsed                                                        **Never logged in**
+hplip                                                               **Never logged in**
+gnome-remote-desktop                                                    **Never logged in**
+polkitd                                                             **Never logged in**
+rtkit                                                               **Never logged in**
+colord                                                              **Never logged in**
+gnome-initial-setup                                                    **Never logged in**
+gdm                                                                 **Never logged in**
+nm-openvpn                                                          **Never logged in**
+ubuntu           pts/1    192.168.18.208                            Mon Jun  9 19:55:42 +0700 2025
+sshd                                                                **Never logged in**
+witness                                                             **Never logged in**
+rafly            pts/2    192.168.18.208                            Sun Jun  8 15:42:06 +0700 2025
+izanaqi                                                             **Never logged in**
+rizki                                                               **Never logged in**
+bind                                                                **Never logged in**
+--- Failed Login Attempts ---
+May 11 11:47:54 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+May 11 11:48:06 ubuntu sshd[2944]: Failed password for root from 192.168.18.208 port 58888 ssh2
+Jun 02 11:39:15 ubuntu sshd[3123]: Failed password for root from 192.168.54.69 port 49509 ssh2
+Jun 02 14:34:19 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:31 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 02 14:34:44 ubuntu sshd[5299]: Failed password for izanaqi from 192.168.248.69 port 61876 ssh2
+Jun 03 15:42:06 ubuntu sshd[3377]: Failed password for ubuntu from 10.110.0.178 port 59541 ssh2
+=== End of Audit ===
+
